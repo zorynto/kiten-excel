@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-label="数式不要。選択列を右の列へ安全に書き出す流れ">
+  <rect x="0.5" y="0.5" width="959" height="267" rx="18" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+  <text x="40" y="34" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#4A403D">EXCEL ADD-IN · TASKPANE FLOW</text>
+  <text x="40" y="60" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="20" font-weight="800" fill="#1D1918">数式不要。選択列を右の列へ安全に書き出す流れ</text>
+  <g>
+      <rect x="40" y="82" width="204" height="132" rx="12" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="56" y="108" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#8F3A35">01 · SELECT</text>
+      <text x="56" y="132" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14.5" font-weight="800" fill="#1D1918">住所の 1 列を選択</text>
+      <text x="56" y="156" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">見出し行を自動判別</text>
+      <text x="56" y="175" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">最大 5,000 行まで対応</text>
+      <text x="56" y="194" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">上書きセル数を事前表示</text>
+    </g>
+    <g stroke="#4A403D" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+               <line x1="248" y1="148" x2="260" y2="148"/>
+               <polyline points="255,143.5 260.5,148 255,152.5"/>
+             </g>
+  <g>
+      <rect x="265" y="82" width="204" height="132" rx="12" fill="#FBF9F7" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="281" y="108" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#8F3A35">02 · DEDUPE</text>
+      <text x="281" y="132" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14.5" font-weight="800" fill="#1D1918">重複排除・書式保護</text>
+      <text x="281" y="156" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">同一住所は1回だけ送信</text>
+      <text x="281" y="175" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">文字列列を事前に「@」設定</text>
+      <text x="281" y="194" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">「1-2」の日付化を防止</text>
+    </g>
+    <g stroke="#4A403D" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+               <line x1="473" y1="148" x2="485" y2="148"/>
+               <polyline points="480,143.5 485.5,148 480,152.5"/>
+             </g>
+  <g>
+      <rect x="490" y="82" width="204" height="132" rx="12" fill="#1D1918" stroke="#1D1918" stroke-width="1"/>
+      <text x="506" y="108" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#C35C55">03 · API</text>
+      <text x="506" y="132" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14.5" font-weight="800" fill="#FBF9F7">Kiten API で解析</text>
+      <text x="506" y="156" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#B8AEA9">POST /v1/parse</text>
+      <text x="506" y="175" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#B8AEA9">50件ごとに途中反映</text>
+      <text x="506" y="194" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#B8AEA9">途中中止も結果を保持</text>
+    </g>
+    <g stroke="#4A403D" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+               <line x1="698" y1="148" x2="710" y2="148"/>
+               <polyline points="705,143.5 710.5,148 705,152.5"/>
+             </g>
+  <g>
+      <rect x="715" y="82" width="204" height="132" rx="12" fill="#F1ECE8" stroke="#D8D1CC" stroke-width="1"/>
+      <text x="731" y="108" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#8F3A35">04 · SHEET</text>
+      <text x="731" y="132" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="14.5" font-weight="800" fill="#1D1918">右の列へ一括出力</text>
+      <text x="731" y="156" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">都道府県〜建物・郵便番号</text>
+      <text x="731" y="175" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">緯度経度（未確定は空欄）</text>
+      <text x="731" y="194" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="11.5" fill="#4A403D">L1–L5・要確認・2指紋</text>
+    </g>
+    
+  <line x1="40" y1="232" x2="920" y2="232" stroke="#E5DFDA" stroke-width="1"/>
+  <circle cx="46" cy="249" r="3.5" fill="#8F3A35"/>
+  <text x="58" y="253" font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" font-size="12" fill="#4A403D">API キーはこの PC のローカル領域にのみ保存し、Excel ブック内には一切書き込みません。</text>
+</svg>

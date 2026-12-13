@@ -1,0 +1,429 @@
+{
+ "l5_isj": {
+  "success": true,
+  "raw_address": "東京都町田市森野6丁目",
+  "normalized": "東京都町田市森野6丁目",
+  "confidence": 1.0,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "東京都",
+   "city": "町田市",
+   "ward": "",
+   "daiji": "森野",
+   "block": "6丁目",
+   "num": "",
+   "direction": "",
+   "building": "",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "13209",
+   "machiaza_id": "1320980006006",
+   "pref_kana": "トウキョウト",
+   "pref_roma": "Tokyo",
+   "city_kana": "マチダシ",
+   "city_roma": "Machida-shi",
+   "town_kana": "モリノ",
+   "town_roma": "Morino",
+   "addr_flg": 0,
+   "paradigm": "chiban",
+   "elevation_m": 87.1,
+   "source": "isj",
+   "parcel_fingerprint": "b25ff010c1d9c382"
+  },
+  "coordinates": {
+   "lat": 35.552127838134766,
+   "lon": 139.43060302734375,
+   "precision": "isj",
+   "matched": true,
+   "matched_town": "森野6丁目",
+   "corrections": [
+    "elevation_from_dem10b"
+   ]
+  },
+  "quality": {
+   "overall": 1.0,
+   "completeness": 1.0,
+   "confidence": 1.0,
+   "geocoder_match": true,
+   "validity_level": 5,
+   "validity_reason": "full_hierarchy",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 23.190862,
+  "n_addresses": 1,
+  "annotations": {},
+  "fingerprint": "139956c742fa8f0a"
+ },
+ "l5_centroid": {
+  "success": true,
+  "raw_address": "岩手県花巻市万丁目",
+  "normalized": "岩手県花巻市万丁目",
+  "confidence": 0.75,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "岩手県",
+   "city": "花巻市",
+   "ward": "",
+   "daiji": "",
+   "block": "万丁目",
+   "num": "",
+   "direction": "",
+   "building": "",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "03205",
+   "pref_kana": "イワテケン",
+   "pref_roma": "Iwate",
+   "city_kana": "ハナマキシ",
+   "city_roma": "Hanamaki-shi",
+   "addr_flg": 0,
+   "paradigm": "chiban",
+   "elevation_m": 65.7,
+   "source": "centroid",
+   "parcel_fingerprint": "92f1d12861e57f57"
+  },
+  "coordinates": {
+   "lat": 39.39860035460672,
+   "lon": 141.13358137342664,
+   "precision": "centroid",
+   "matched": true,
+   "corrections": [
+    "town_prefix_scan_ambiguous",
+    "municipality_isj_mean_centroid",
+    "elevation_from_dem10b"
+   ]
+  },
+  "quality": {
+   "overall": 0.8,
+   "completeness": 0.75,
+   "confidence": 0.75,
+   "geocoder_match": true,
+   "validity_level": 5,
+   "validity_reason": "full_hierarchy",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 22.158697,
+  "n_addresses": 1,
+  "annotations": {},
+  "fingerprint": "8f10d8489f0676ae"
+ },
+ "l5_building": {
+  "success": true,
+  "raw_address": "大阪府大阪市中央区上町A-12",
+  "normalized": "大阪府大阪市中央区上町A-12",
+  "confidence": 1.0,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "大阪府",
+   "city": "大阪市",
+   "ward": "中央区",
+   "daiji": "上町",
+   "block": "",
+   "num": "",
+   "direction": "",
+   "building": "A-12",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "27128",
+   "machiaza_id": "2712840072000",
+   "pref_kana": "オオオオササカカフフ",
+   "pref_roma": "Osaka",
+   "city_kana": "オオオオササカカシシ",
+   "city_roma": "Osaka-shi",
+   "town_kana": "ウエマチ",
+   "town_roma": "Uemachi",
+   "zip_code": "5400005",
+   "addr_flg": 1,
+   "paradigm": "standard",
+   "elevation_m": 20.5,
+   "source": "isj",
+   "zip_inferred": "5400005",
+   "zip_source": "database",
+   "parcel_fingerprint": "279221aaaae19075"
+  },
+  "coordinates": {
+   "lat": 34.67743682861328,
+   "lon": 135.52081298828125,
+   "precision": "isj",
+   "matched": true,
+   "matched_town": "上町",
+   "corrections": [
+    "elevation_from_dem10b"
+   ]
+  },
+  "quality": {
+   "overall": 0.84,
+   "completeness": 0.6,
+   "confidence": 1.0,
+   "geocoder_match": true,
+   "validity_level": 5,
+   "validity_reason": "full_hierarchy",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 29.203716,
+  "n_addresses": 1,
+  "annotations": {},
+  "fingerprint": "1476bf48e20ff100"
+ },
+ "l3_none": {
+  "success": true,
+  "raw_address": "埼玉県春日部市大字八丁目353番地",
+  "normalized": "埼玉県春日部市大字八丁目353番地",
+  "confidence": 0.7,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "埼玉県",
+   "city": "春日部市",
+   "ward": "",
+   "daiji": "大字",
+   "block": "八八丁丁目目353番番地地",
+   "num": "",
+   "direction": "",
+   "building": "",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "11214",
+   "pref_kana": "サイタマケン",
+   "pref_roma": "Saitama",
+   "city_kana": "カスカベシ",
+   "city_roma": "Kasukabe-shi",
+   "addr_flg": 0,
+   "paradigm": "chiban",
+   "source": "none",
+   "parcel_fingerprint": "3058f99545b61202"
+  },
+  "coordinates": {
+   "lat": 0.0,
+   "lon": 0.0,
+   "precision": "none",
+   "matched": false
+  },
+  "quality": {
+   "overall": 0.68,
+   "completeness": 1.0,
+   "confidence": 0.7,
+   "geocoder_match": false,
+   "validity_level": 3,
+   "validity_reason": "town_unverified",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 28.151722,
+  "n_addresses": 1,
+  "annotations": {},
+  "fingerprint": "dba191e15ca8f949"
+ },
+ "l3_isj": {
+  "success": true,
+  "raw_address": "埼玉県春日部市八丁目353",
+  "normalized": "埼玉県春日部市8丁目353",
+  "confidence": 0.7,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "埼玉県",
+   "city": "春日部市",
+   "ward": "",
+   "daiji": "八丁目",
+   "block": "353",
+   "num": "",
+   "direction": "",
+   "building": "",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "11214",
+   "machiaza_id": "1121430069000",
+   "pref_kana": "ササイイタタママケケンン",
+   "pref_roma": "Saitama",
+   "city_kana": "カカススカカベベシシ",
+   "city_roma": "Kasukabe-shi",
+   "town_kana": "ハッチョウメ",
+   "town_roma": "Hatchome",
+   "zip_code": "3440006",
+   "addr_flg": 0,
+   "paradigm": "chiban",
+   "elevation_m": 5.6,
+   "source": "isj",
+   "zip_inferred": "3440006",
+   "zip_source": "database",
+   "parcel_fingerprint": "12e1c13e1e1502eb"
+  },
+  "coordinates": {
+   "lat": 35.98588562011719,
+   "lon": 139.76129150390625,
+   "precision": "isj",
+   "matched": true,
+   "matched_town": "8丁目",
+   "corrections": [
+    "town_resolved_via_grid_kanji",
+    "elevation_from_dem10b"
+   ]
+  },
+  "quality": {
+   "overall": 0.88,
+   "completeness": 1.0,
+   "confidence": 0.7,
+   "geocoder_match": true,
+   "validity_level": 3,
+   "validity_reason": "town_unverified",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 29.177598,
+  "n_addresses": 1,
+  "annotations": {},
+  "fingerprint": "db15fec9ac2ffc0b"
+ },
+ "l2_conflict": {
+  "success": true,
+  "raw_address": "福岡県西野町七丁目北町",
+  "normalized": "福岡県西野町七丁目北町",
+  "confidence": 0.26252905,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "福岡県",
+   "city": "",
+   "ward": "",
+   "daiji": "西西野野町町",
+   "block": "七七丁丁目目",
+   "num": "",
+   "direction": "",
+   "building": "北町",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "addr_flg": 0,
+   "paradigm": "standard",
+   "source": "none",
+   "parcel_fingerprint": "6b6ed85de6d0cabb"
+  },
+  "coordinates": {
+   "lat": 0.0,
+   "lon": 0.0,
+   "precision": "none",
+   "matched": false
+  },
+  "quality": {
+   "overall": 0.34501162,
+   "completeness": 0.6,
+   "confidence": 0.26252905,
+   "geocoder_match": false,
+   "validity_level": 2,
+   "validity_reason": "hierarchy_conflict",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 17.188325000000003,
+  "n_addresses": 1,
+  "annotations": {
+   "degraded_reasons": [
+    "hierarchy_conflict"
+   ]
+  },
+  "fingerprint": "19708ebe2b622712"
+ },
+ "annotated": {
+  "success": true,
+  "raw_address": "八街市八街は18番地2 (は・ハ・八の確認).",
+  "normalized": "千葉県八街市八街は18番地2",
+  "confidence": 1.0,
+  "method": "crf_guardian",
+  "components": {
+   "prefecture": "千葉県",
+   "city": "八街市",
+   "ward": "",
+   "daiji": "八街は",
+   "block": "18番地2",
+   "num": "",
+   "direction": "",
+   "building": "",
+   "floor": "",
+   "room": "",
+   "org": "",
+   "landmark": ""
+  },
+  "metadata": {
+   "jis_code": "12230",
+   "machiaza_id": "1223010028000",
+   "pref_kana": "チバケン",
+   "pref_roma": "Chiba",
+   "city_kana": "ヤチマタシ",
+   "city_roma": "Yachimata-shi",
+   "town_kana": "ヤチマタハ",
+   "town_roma": "Yachimataha",
+   "zip_code": "2891107",
+   "addr_flg": 0,
+   "paradigm": "chiban",
+   "elevation_m": 40.3,
+   "source": "isj",
+   "zip_inferred": "2891107",
+   "zip_source": "database",
+   "parcel_fingerprint": "653af00244a1250a"
+  },
+  "coordinates": {
+   "lat": 35.69960403442383,
+   "lon": 140.3047637939453,
+   "precision": "isj",
+   "matched": true,
+   "matched_town": "八街は",
+   "corrections": [
+    "elevation_from_dem10b"
+   ]
+  },
+  "quality": {
+   "overall": 1.0,
+   "completeness": 1.0,
+   "confidence": 1.0,
+   "geocoder_match": true,
+   "validity_level": 5,
+   "validity_reason": "full_hierarchy",
+   "single_tenant": false
+  },
+  "resolved_from": "",
+  "spatial_path": "",
+  "execution_time_ms": 40.446075,
+  "n_addresses": 1,
+  "annotations": {
+   "notes": [
+    "parenthetical: (は・ハ・八の確認)"
+   ],
+   "injected": [
+    "千",
+    "葉",
+    "県"
+   ]
+  },
+  "fingerprint": "5b9f6f3be4ffc9b2"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@zorynto/kiten-excel",
+  "version": "0.1.0",
+  "description": "Excel で選んだ住所列を Zorynto Kiten API で分解・正規化・郵便番号・緯度経度・2指紋出力するアドイン",
+  "license": "MIT",
+  "author": "Zorynto",
+  "homepage": "https://zorynto.com/addons/excel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zorynto/kiten-excel.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "linkedom": "^0.18.15",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,30 @@
+/* Zorynto palette: ink / umber / stone / bone / paper. No shadows, no motion. The pane is about 320px wide. */
+:root { --ink: #1D1918; --umber: #4A403D; --stone: #B8AEA9; --bone: #F1ECE8; --paper: #FBF9F7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 500 13px/1.7 "Yu Gothic UI", "Meiryo UI", "Hiragino Sans", sans-serif; }
+.zk { padding: 16px 14px 48px; }
+h1 { margin: 0 0 6px; font-size: 20px; font-weight: 900; }
+h2 { margin: 24px 0 6px; padding-top: 10px; border-top: 1px solid var(--stone); font-size: 14px; font-weight: 900; }
+.lead, .note { margin: 4px 0 0; color: var(--umber); font-size: 12px; }
+label { display: block; margin: 10px 0 4px; font-weight: 700; }
+input[type=password], input[type=url], input[type=number], select { width: 100%; height: 32px; padding: 0 8px; border: 1px solid var(--stone); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; }
+input.narrow { width: 96px; }
+input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.chk { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.chk label { margin: 0; font-weight: 500; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+.sel { margin: 4px 0; font-weight: 700; word-break: break-all; }
+.row { display: flex; gap: 8px; margin: 8px 0; flex-wrap: wrap; }
+.btn { height: 32px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); font: 700 13px inherit; cursor: pointer; }
+.btn:hover { background: var(--bone); }
+.btn--primary { background: var(--ink); color: var(--paper); }
+.btn--primary:hover { background: var(--umber); }
+.btn:disabled { background: var(--bone); color: var(--stone); border-color: var(--stone); cursor: default; }
+.run { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--stone); }
+.confirm { margin: 12px 0; padding: 12px; border: 1px solid var(--ink); border-radius: 10px; }
+.confirm p { margin: 0 0 8px; white-space: pre-line; }
+progress { width: 100%; height: 12px; }
+.status { margin: 12px 0 0; font-weight: 700; white-space: pre-line; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-weight: 700; }
+[hidden] { display: none !important; }
